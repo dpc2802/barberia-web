@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbería Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',sans-serif;
+  background:#0b0b0b;
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  min-height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+  url("https://images.unsplash.com/photo-1599351431613-18ef1fdd27e1") center/cover;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 80px;
+}
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:1.6rem;
+  letter-spacing:2px;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:40px;
+}
+nav ul a{
+  color:#fff;
+  text-decoration:none;
+  opacity:.85;
+  font-size:.9rem;
+}
+.btn{
+  background:#c9a14a;
+  color:#000;
+  padding:14px 32px;
+  text-decoration:none;
+  font-size:.85rem;
+  font-weight:500;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding-bottom:120px;
+}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:4rem;
+  margin-bottom:25px;
+}
+.hero p{
+  max-width:600px;
+  margin:auto;
+  opacity:.85;
+  line-height:1.8;
+}
+
+/* SECCIONES */
+section{
+  padding:110px 80px;
+}
+.oscuro{background:#111}
+.gris{background:#0f0f0f}
+.titulo{
+  font-family:'Playfair Display',serif;
+  font-size:2.6rem;
+  margin-bottom:20px;
+}
+.texto{
+  max-width:650px;
+  opacity:.85;
+  line-height:1.8;
+}
+
+/* CARDS */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:40px;
+  margin-top:60px;
+}
+.card{
+  background:#0b0b0b;
+  border:1px solid rgba(255,255,255,.08);
+  padding:45px 35px;
+  transition:.3s;
+}
+.card:hover{
+  border-color:#c9a14a;
+  transform:translateY(-6px);
+}
+.card h3{
+  font-family:'Playfair Display',serif;
+  margin-bottom:10px;
+}
+.card strong{
+  display:block;
+  margin-top:15px;
+  color:#c9a14a;
+  font-size:1.1rem;
+}
+
+/* GALERIA */
+.galeria{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+  margin-top:60px;
+}
+.galeria img{
+  width:100%;
+  height:360px;
+  object-fit:cover;
+  filter:grayscale(100%);
+  transition:.4s;
+}
+.galeria img:hover{
+  filter:grayscale(0);
+  transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+  background:#070707;
+  padding:50px 80px;
+  border-top:1px solid rgba(255,255,255,.08);
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:20px;
+}
+footer span{
+  font-size:.85rem;
+  opacity:.6;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:#25d366;
+  color:#fff;
+  padding:15px 24px;
+  border-radius:50px;
+  text-decoration:none;
+  font-size:.9rem;
+  z-index:999;
+}
+
+/* ANIMACIONES */
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s ease;
+}
+.fade.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  nav ul{display:none}
+  nav{padding:20px 30px}
+  section{padding:80px 30px}
+  .hero h1{font-size:2.6rem}
+}
+</style>
+</head>
+
+<body>
+
+<header id="inicio">
+<nav>
+  <div class="logo">THE BARBER</div>
+  <ul>
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#precios">Precios</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/573148883214" class="btn" target="_blank">Agendar cita</a>
+</nav>
+
+<div class="hero fade">
+  <h1>La mejor barbería de la ciudad</h1>
+  <p>Estilo, precisión y experiencia premium para hombres que cuidan su imagen.</p>
+</div>
+</header>
+
+<section id="nosotros" class="oscuro fade">
+<h2 class="titulo">Sobre nosotros</h2>
+<p class="texto">
+Especialistas en cortes masculinos, barba y afeitado clásico.
+Cada visita es una experiencia de alto nivel.
+</p>
+</section>
+
+<section id="servicios" class="gris fade">
+<h2 class="titulo">Servicios</h2>
+<div class="grid">
+  <div class="card fade"><h3>Corte masculino</h3><p>Clásico o moderno</p></div>
+  <div class="card fade"><h3>Barba premium</h3><p>Perfilado profesional</p></div>
+  <div class="card fade"><h3>Afeitado clásico</h3><p>Toalla caliente</p></div>
+</div>
+</section>
+
+<section id="precios" class="oscuro fade">
+<h2 class="titulo">Nuestros precios</h2>
+<div class="grid">
+  <div class="card fade"><h3>Corte</h3><strong>$25.000 COP</strong></div>
+  <div class="card fade"><h3>Corte + barba</h3><strong>$40.000 COP</strong></div>
+  <div class="card fade"><h3>Afeitado premium</h3><strong>$30.000 COP</strong></div>
+</div>
+</section>
+
+<section class="gris fade">
+<h2 class="titulo">Nuestros trabajos</h2>
+<div class="galeria">
+  <img src="https://images.unsplash.com/photo-1621607511911-11c8a35d84f8">
+  <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486">
+  <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35">
+</div>
+</section>
+
+<section id="contacto" class="oscuro fade">
+<h2 class="titulo">Reserva tu experiencia</h2>
+<p class="texto">
+Atención personalizada, ambiente exclusivo y resultados impecables.
+</p>
+<br>
+<a href="https://wa.me/573148883214" class="btn" target="_blank">Contactar ahora</a>
+</section>
+
+<footer>
+<span>© 2026 The Barber</span>
+<span>Diseño web premium</span>
+</footer>
+
+<a href="https://wa.me/573148883214" class="whatsapp" target="_blank">WhatsApp</a>
+
+<script>
+const faders=document.querySelectorAll('.fade');
+const appear=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('visible');
+}
+});
+},{threshold:.2});
+faders.forEach(f=>appear.observe(f));
+</script>
+
+</body>
+</html>
